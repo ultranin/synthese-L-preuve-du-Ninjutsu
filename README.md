@@ -97,45 +97,74 @@ Insérez l'image ici
 
 Insérez l'image ici
 
-## 5. Le plan de développement
-
+### 5. Le plan de développement
+ 
+### Idéation / recherche
+ 
+* Tâche 1 : Définir le concept du jeu et l'expérience recherchée en réalité virtuelle.
+ 
+* Tâche 2 : Étudier le lieu de présentation et le public cible.
+ 
+* Tâche 3 : Rechercher les technologies nécessaires (casque VR, manettes et logiciels).
+ 
+* Intervenants : Créateur du jeu et enseignant.
+ 
+* Livrable de fin de phase : Un concept détaillé du jeu et une liste des technologies nécessaires.
+ 
 ### Préproduction
-
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
-
+ 
+* Tâche 1 : Créer le scénario des interactions et des épreuves.
+ 
+* Tâche 2 : Dessiner les plans du dojo et des différentes salles.
+ 
+* Tâche 3 : Réaliser des prototypes et préparer la liste du matériel.
+ 
+* Intervenants : Créateur du jeu et programmeur.
+ 
+* Livrable de fin de phase : Les plans, les schémas et les prototypes du jeu.
+ 
 ### Production
-
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
-
+ 
+* Tâche 1 : Créer les contenus visuels et sonores du jeu.
+ 
+* Tâche 2 : Programmer les interactions et les énigmes en réalité virtuelle.
+ 
+* Tâche 3 : Intégrer les éléments 3D et le matériel VR.
+ 
+* Intervenants : Créateur du jeu et programmeur.
+ 
+* Livrable de fin de phase : Une version jouable du jeu avec ses différentes salles.
+ 
 ### Postproduction
-
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
-
+ 
+* Tâche 1 : Installer et préparer le matériel sur place.
+ 
+* Tâche 2 : Calibrer le casque VR et tester les interactions, les sons et les effets visuels.
+ 
+* Tâche 3 : Faire tester le jeu à quelques personnes et corriger les problèmes.
+ 
+* Intervenants : Créateur du jeu et testeurs.
+ 
+* Livrable de fin de phase : Une version finale testée et fonctionnelle.
+ 
 ### Opération
-
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
-
+ 
+* Tâche 1 : Vérifier et entretenir le matériel VR.
+ 
+* Tâche 2 : Surveiller les joueurs pendant l'expérience.
+ 
+* Tâche 3 : Démonter le matériel et documenter le fonctionnement de l'installation.
+ 
+* Intervenants : Opérateur et créateur du jeu.
+ 
+* Livrable ou mesure de succès : Une installation fonctionnelle, sécuritaire et bien documentée.
+ 
 ### Les risques et la sécurité
-
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
-
+ 
+* Risque 1 : Le joueur pourrait perdre l'équilibre ou heurter un objet pendant qu'il porte le casque. (Solution : prévoir une zone dégagée et surveiller le joueur.)
+ 
+* Risque 2 : Le casque VR pourrait devenir inconfortable. (Solution : permettre au joueur de faire une pause et de retirer le casque à tout moment.)
+ 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
