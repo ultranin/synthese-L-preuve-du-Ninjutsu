@@ -47,26 +47,31 @@ La concurrence
 | Escape Game traditionnel              | Énigmes et travail de réflexion.   | Le joueur reste dans un environnement réel.                                | Notre jeu utilise la réalité virtuelle.                  |
 | Jeux VR d'aventure                    | Immersion et liberté de mouvement. | Ils ne sont pas nécessairement basés sur les arts martiaux ou le ninjutsu. | Chaque salle représente une compétence liée au ninjutsu. |
 
-## 2. Le concept
-
-- Description et intrigue (ou thème) : ...
-- Durée de l'expérience et nombre de visiteurs en même temps : ...
-- Opérateur ou acteur nécessaire : ...
-
+### 2\. Le concept
+ 
+* Description et intrigue : Le joueur incarne un jeune élève qui doit suivre un entraînement en ninjutsu. Son maître souhaite vérifier s'il possède les compétences nécessaires pour maîtriser cet art. Pour le prouver, il devra réussir plusieurs épreuves dans un dojo mystérieux. Chaque salle représente une compétence différente, comme l'agilité, l'ouïe, la mémoire et l'observation. En réussissant les défis, il pourra avancer jusqu'à la dernière épreuve.
+ 
+* Durée de l'expérience et nombre de visiteurs en même temps : Environ 15 à 20 minutes par joueur. Une personne joue à la fois.
+ 
+* Opérateur ou acteur nécessaire : Une personne pour installer le casque VR, expliquer les commandes et assurer la sécurité du joueur.
+ 
 ### Les éléments importants appliqués au projet
-
-<!-- Au moins 5 sur 6 : engagement sensoriel, conception spatiale, signaux visuels et sonores, interactivité et agentivité, technologie invisible, narration -->
-
-- **Engagement sensoriel** (quels sens sont sollicités ?) : ...
-- **Conception spatiale** (quel parcours les visiteurs suivent-ils ?) : ...
-- **Signaux visuels et sonores** : ...
-- **Interactivité et agentivité** (quelle action, quelle rétroaction : son, lumière, porte qui s'ouvre ?) : ...
-- **Technologie invisible** (comment cachez-vous fils, capteurs, ordinateurs ?) : ...
-- **Narration** (quelle est l'histoire ou le thème ?) : ...
-
+ 
+* Engagement sensoriel : La vue et l'ouïe seront principalement sollicitées. Le joueur pourra aussi utiliser ses mouvements pour interagir avec le monde virtuel.
+ 
+* Conception spatiale : Le joueur commencera dans un dojo principal, puis avancera dans différentes salles représentant chacune une épreuve.
+ 
+* Signaux visuels et sonores : Des lumières, des couleurs, des sons et des indications guideront le joueur pendant les défis.
+ 
+* Interactivité et agentivité : Le joueur pourra attraper des objets, toucher des éléments, se déplacer et résoudre des énigmes. Ses actions provoqueront des réactions dans le jeu.
+ 
+* Technologie invisible : Le casque VR et les manettes seront les principaux équipements. Les câbles et les appareils seront placés à l'écart de la zone de jeu.
+ 
+* Narration : Un jeune élève doit réussir les épreuves de son maître pour prouver qu'il possède les compétences nécessaires pour maîtriser le ninjutsu.
+ 
 ### En quoi le concept répond aux attentes du public
-
-...
+ 
+Le projet permet aux enfants et aux adolescents de vivre une aventure interactive plutôt que de simplement regarder un écran. Les différentes épreuves offrent de la variété et permettent aux joueurs de réfléchir, d'observer et de participer activement à l'expérience.
 
 ## 3. La direction artistique (moodboard)
 
