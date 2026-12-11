@@ -165,7 +165,7 @@ Insérez l'image ici
  
 * Risque 2 : Le casque VR pourrait devenir inconfortable. (Solution : permettre au joueur de faire une pause et de retirer le casque à tout moment.)
  
-### 6\. Le plan de financement
+## 6\. Le plan de financement
  
 Exemple de campagne de financement participatif :
  
@@ -179,7 +179,7 @@ Exemple de campagne de financement participatif :
  
 * Pourquoi elle rejoint le public cible : Ces plateformes permettent de montrer les salles, les énigmes et l'expérience en réalité virtuelle aux personnes qui aiment les jeux vidéo.
  
-### 7\. La conclusion
+## 7\. La conclusion
  
 * Ce qui rend le projet innovant : Le jeu combine un Escape Game avec la réalité virtuelle. Le joueur entre directement dans le dojo et utilise ses mouvements pour participer aux épreuves.
  
