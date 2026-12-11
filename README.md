@@ -1,4 +1,4 @@
-### L'Épreuve du Ninjutsu – VR
+# L'Épreuve du Ninjutsu – VR
  
 Phrase choc : « Aurez-vous les compétences nécessaires pour maîtriser le ninjutsu ? »
  
@@ -6,7 +6,7 @@ Phrase choc : « Aurez-vous les compétences nécessaires pour maîtriser le nin
  
 * Auteur : Ton nom.
  
-### 1\. L'analyse des besoins
+## 1\. L'analyse des besoins
  
 ### Le public cible
  
@@ -47,7 +47,7 @@ La concurrence
 | Escape Game traditionnel              | Énigmes et travail de réflexion.   | Le joueur reste dans un environnement réel.                                | Notre jeu utilise la réalité virtuelle.                  |
 | Jeux VR d'aventure                    | Immersion et liberté de mouvement. | Ils ne sont pas nécessairement basés sur les arts martiaux ou le ninjutsu. | Chaque salle représente une compétence liée au ninjutsu. |
 
-### 2\. Le concept
+## 2\. Le concept
  
 * Description et intrigue : Le joueur incarne un jeune élève qui doit suivre un entraînement en ninjutsu. Son maître souhaite vérifier s'il possède les compétences nécessaires pour maîtriser cet art. Pour le prouver, il devra réussir plusieurs épreuves dans un dojo mystérieux. Chaque salle représente une compétence différente, comme l'agilité, l'ouïe, la mémoire et l'observation. En réussissant les défis, il pourra avancer jusqu'à la dernière épreuve.
  
@@ -97,7 +97,7 @@ Insérez l'image ici
 
 Insérez l'image ici
 
-### 5. Le plan de développement
+## 5. Le plan de développement
  
 ### Idéation / recherche
  
@@ -165,22 +165,28 @@ Insérez l'image ici
  
 * Risque 2 : Le casque VR pourrait devenir inconfortable. (Solution : permettre au joueur de faire une pause et de retirer le casque à tout moment.)
  
-## 6. Le plan de financement
-
-| Palier | Récompense |
-|---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
-
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
-
-## 7. La conclusion
-
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
-
+### 6\. Le plan de financement
+ 
+Exemple de campagne de financement participatif :
+ 
+| Palier   | Récompense                                                    |
+| -------- | ------------------------------------------------------------- |
+| 1 – 5 $  | Remerciement numérique.                                       |
+| 2 – 15 $ | Remerciement et nom dans les crédits du jeu.                  |
+| 3 – 30 $ | Nom dans les crédits et accès à une version de démonstration. |
+ 
+* Promotion de la campagne : Publier une courte vidéo de présentation sur TikTok et Instagram.
+ 
+* Pourquoi elle rejoint le public cible : Ces plateformes permettent de montrer les salles, les énigmes et l'expérience en réalité virtuelle aux personnes qui aiment les jeux vidéo.
+ 
+### 7\. La conclusion
+ 
+* Ce qui rend le projet innovant : Le jeu combine un Escape Game avec la réalité virtuelle. Le joueur entre directement dans le dojo et utilise ses mouvements pour participer aux épreuves.
+ 
+* Ce qui le distingue de la concurrence : Chaque salle représente une compétence différente liée au ninjutsu, comme l'agilité, l'ouïe, la mémoire et l'observation.
+ 
+* Pourquoi il pourrait attirer des contributeurs : Le projet propose une expérience originale et interactive qui permet de découvrir un univers japonais à travers la réalité virtuelle.
+ 
 ## 8. Sources et crédits
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
