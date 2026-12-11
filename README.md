@@ -1,29 +1,51 @@
-# Titre de l'installation
-
-Phrase choc : ...
-
-- Type de projet : installation immersive et interactive
-- Auteur : ...
-
-## 1. L'analyse des besoins
-
+### L'Épreuve du Ninjutsu – VR
+ 
+Phrase choc : « Aurez-vous les compétences nécessaires pour maîtriser le ninjutsu ? »
+ 
+* Type de projet : Installation immersive et interactive – jeu vidéo en réalité virtuelle (VR).
+ 
+* Auteur : Ton nom.
+ 
+### 1\. L'analyse des besoins
+ 
 ### Le public cible
-
-Nommer le public cible (ex. : les familles avec des enfants de 6 à 12 ans qui visitent un musée) : ...
-
-Ce qui est important pour ce public : ...
-
+ 
+Public cible : Les enfants et les adolescents de 10 à 16 ans qui aiment les jeux vidéo, les défis et l'univers du ninjutsu.
+ 
+Ce qui est important pour ce public :
+ 
+* Avoir une expérience amusante et interactive.
+ 
+* Pouvoir participer directement aux épreuves.
+ 
+* Découvrir des défis variés.
+ 
+* Avoir une progression et des objectifs à atteindre.
+ 
+* Pouvoir jouer sans avoir besoin d'une grande expérience en réalité virtuelle.
+ 
 ### Le lieu
+ 
+* Où l'installation est présentée : Dans une salle de jeu, un centre de loisirs ou un événement consacré aux jeux vidéo.
+ 
+* Contraintes du lieu :
+ 
+    * Avoir suffisamment d'espace pour bouger avec le casque VR.
+ 
+    * Avoir une bonne connexion électrique.
+ 
+    * Prévoir un éclairage adapté.
+ 
+    * Avoir un espace sécuritaire sans obstacles.
+ 
+    * Prévoir un endroit pour attendre son tour.
 
-- Où l'installation est présentée (musée, salle, extérieur) : ...
-- Contraintes du lieu (superficie, éclairage, électricité, accès) : ...
-
-### La concurrence
-
-| Installation ou expérience comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
-|---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+La concurrence
+ 
+| Installation ou expérience comparable | Ses forces                         | Ses faiblesses                                                             | Ce qui nous distingue                                    |
+| ------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------- |
+| Escape Game traditionnel              | Énigmes et travail de réflexion.   | Le joueur reste dans un environnement réel.                                | Notre jeu utilise la réalité virtuelle.                  |
+| Jeux VR d'aventure                    | Immersion et liberté de mouvement. | Ils ne sont pas nécessairement basés sur les arts martiaux ou le ninjutsu. | Chaque salle représente une compétence liée au ninjutsu. |
 
 ## 2. Le concept
 
