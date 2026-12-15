@@ -51,7 +51,7 @@ La concurrence
  
 * Description et intrigue : Le joueur incarne un jeune élève qui doit suivre un entraînement en ninjutsu. Son maître souhaite vérifier s'il possède les compétences nécessaires pour maîtriser cet art. Pour le prouver, il devra réussir plusieurs épreuves dans un dojo mystérieux. Chaque salle représente une compétence différente, comme l'agilité, l'ouïe, la mémoire et l'observation. En réussissant les défis, il pourra avancer jusqu'à la dernière épreuve.
  
-* Durée de l'expérience et nombre de visiteurs en même temps : Environ 15 à 20 minutes par joueur. Une personne joue à la fois.
+* Durée de l'expérience et nombre de visiteurs en même temps : Environ 15 min à 1h par joueur. Une personne joue à la fois.
  
 * Opérateur ou acteur nécessaire : Une personne pour installer le casque VR, expliquer les commandes et assurer la sécurité du joueur.
  
@@ -171,9 +171,9 @@ Exemple de campagne de financement participatif :
  
 | Palier   | Récompense                                                    |
 | -------- | ------------------------------------------------------------- |
-| 1 – 5 $  | Remerciement numérique.                                       |
-| 2 – 15 $ | Remerciement et nom dans les crédits du jeu.                  |
-| 3 – 30 $ | Nom dans les crédits et accès à une version de démonstration. |
+| 1 – 10 $  | Remerciement numérique.                                       |
+| 2 – 50 $ | Remerciement et nom dans les crédits du jeu.                  |
+| 3 – 200 $ | Nom dans les crédits et accès à une version de démonstration. |
  
 * Promotion de la campagne : Publier une courte vidéo de présentation sur TikTok et Instagram.
  
