@@ -98,7 +98,8 @@ Insérez l'image ici
 
 - Scénario d'interaction (diagramme de flux : action du visiteur → réaction de l'installation) :
 
-Insérez l'image ici
+<img width="753" height="408" alt="image" src="https://github.com/user-attachments/assets/26cdaf9b-02a9-49ca-b87d-1501a9835ad7" />
+
 
 - Montage visuel de l'installation en situation :
 
