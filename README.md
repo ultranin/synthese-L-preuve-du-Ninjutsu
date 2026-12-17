@@ -94,7 +94,7 @@ Ambiance générale : Un dojo japonais mystérieux, avec une atmosphère traditi
 
 - Plan du lieu et parcours du visiteur :
 
-Insérez l'image ici
+https://chatgpt.com/s/i_6b2378cc3d988191bb736c1e7f32e5b6
 
 - Scénario d'interaction (diagramme de flux : action du visiteur → réaction de l'installation) :
 
