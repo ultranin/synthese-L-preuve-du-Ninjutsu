@@ -199,3 +199,6 @@ Exemple de campagne de financement participatif :
 
 - « Titre de l'image », par 幻想背景店,Toby Wilson [Source](https://booth.pm/ja/items/6222449?), [Source](https://images.squarespace-cdn.com/content/v1/5b3ad40a266c0780e2af7f63/1697525081723-RC91Q2B7EPQ0N5KTQC9U/108_09.jpg?)
 - Contenu généré par IA : outil et version, requête utilisée : ChatGPT
+
+## PRÉSENTATION CANVA
+lien : https://www.canva.com/design/DAHdbvmd1vc/Czz0NGSmhQi5oOLDKyi96Q/edit
