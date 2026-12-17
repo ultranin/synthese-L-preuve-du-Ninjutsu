@@ -85,7 +85,7 @@ Ambiance générale : Un dojo japonais mystérieux, avec une atmosphère traditi
   Une police épaisse pour les titres et les noms des épreuves.
   Une police simple et lisible pour les consignes.
   Lien avec le projet : Les titres doivent être faciles à remarquer et les instructions faciles à lire pendant le jeu.
-  Ambiance sonore et lumineuse :
+- Ambiance sonore et lumineuse :
   Musique japonaise instrumentale pendant l'exploration.
   Sons de cloche, de vent et de pas.
   Lumières tamisées dans le dojo et éclairages différents selon les épreuves.
