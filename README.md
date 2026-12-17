@@ -201,4 +201,5 @@ Exemple de campagne de financement participatif :
 - Contenu généré par IA : outil et version, requête utilisée : ChatGPT
 
 ## PRÉSENTATION CANVA
-lien : https://www.canva.com/design/DAHdbvmd1vc/Czz0NGSmhQi5oOLDKyi96Q/edit
+
+[Voir le projet sur Canva](https://www.canva.com/design/DAHdbvmd1vc/Czz0NGSmhQi5oOLDKyi96Q/edit)
