@@ -4,7 +4,7 @@ Phrase choc : « Aurez-vous les compétences nécessaires pour maîtriser le nin
  
 * Type de projet : Installation immersive et interactive – jeu vidéo en réalité virtuelle (VR).
  
-* Auteur : Ton nom.
+* Auteur : Federer
  
 ## 1\. L'analyse des besoins
  
@@ -77,11 +77,18 @@ Le projet permet aux enfants et aux adolescents de vivre une aventure interactiv
 
 Insérez l'image ici
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour la signalisation et les consignes) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et lumineuse : ...
+Ambiance générale : Un dojo japonais mystérieux, avec une atmosphère traditionnelle et fantastique.
+- Palette : Ambiance « Dojo mystique ».
+- Couleurs principales : noir, rouge foncé, beige et bleu nuit.
+- Lien avec le projet : Ces couleurs rappellent l'univers du ninjutsu et donnent une ambiance mystérieuse aux salles.
+- Typographies :
+  Une police épaisse pour les titres et les noms des épreuves.
+  Une police simple et lisible pour les consignes.
+  Lien avec le projet : Les titres doivent être faciles à remarquer et les instructions faciles à lire pendant le jeu.
+  Ambiance sonore et lumineuse :
+  Musique japonaise instrumentale pendant l'exploration.
+  Sons de cloche, de vent et de pas.
+  Lumières tamisées dans le dojo et éclairages différents selon les épreuves.
 
 ## 4. La maquette
 
