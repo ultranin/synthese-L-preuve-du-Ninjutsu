@@ -75,7 +75,7 @@ Le projet permet aux enfants et aux adolescents de vivre une aventure interactiv
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+![Moodboard japonais](moodboard.jpg)
 
 Ambiance générale : Un dojo japonais mystérieux, avec une atmosphère traditionnelle et fantastique.
 - Palette : Ambiance « Dojo mystique ».
