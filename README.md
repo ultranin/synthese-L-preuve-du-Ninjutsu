@@ -103,7 +103,7 @@ Ambiance générale : Un dojo japonais mystérieux, avec une atmosphère traditi
 
 - Montage visuel de l'installation en situation :
 
-Insérez l'image ici
+![Montage visuel japonais](108_09.webp)
 
 ## 5. Le plan de développement
  
