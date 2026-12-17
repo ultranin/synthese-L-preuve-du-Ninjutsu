@@ -94,7 +94,7 @@ Ambiance générale : Un dojo japonais mystérieux, avec une atmosphère traditi
 
 - Plan du lieu et parcours du visiteur :
 
-![Maquette de L'Épreuve du Ninjutsu – VR](Plan VR du parcours ninja.png)
+![Maquette du Ninjutsu VR](a_wide_high_detail_game_design_style_infographic.png)
 
 - Scénario d'interaction (diagramme de flux : action du visiteur → réaction de l'installation) :
 
